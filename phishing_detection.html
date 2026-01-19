@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Detection & Awareness System</title>
+    <meta name="description"
+        content="Advanced phishing detection system with email analysis, URL scanning, and security awareness training">
+    <link rel="stylesheet" href="phishing_styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                    <h1>PhishGuard</h1>
+                </div>
+                <p class="tagline">Advanced Phishing Detection & Security Awareness Platform</p>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="email">
+                <svg class="tab-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+                Email Analyzer
+            </button>
+            <button class="tab-btn" data-tab="url">
+                <svg class="tab-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10 13C10.4295 13.5741 10.9774 14.0491 11.6066 14.3929C12.2357 14.7367 12.9315 14.9411 13.6467 14.9923C14.3618 15.0435 15.0796 14.9403 15.7513 14.6897C16.4231 14.4392 17.0331 14.047 17.54 13.54L20.54 10.54C21.4508 9.59695 21.9548 8.33394 21.9434 7.02296C21.932 5.71198 21.4061 4.45791 20.4791 3.53087C19.5521 2.60383 18.298 2.07799 16.987 2.0666C15.676 2.0552 14.413 2.55918 13.47 3.46997L11.75 5.17997"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path
+                        d="M14 11C13.5705 10.4259 13.0226 9.95083 12.3934 9.60707C11.7642 9.26331 11.0684 9.05889 10.3533 9.00768C9.63816 8.95646 8.92037 9.05965 8.24861 9.31023C7.57685 9.5608 6.96684 9.95303 6.45996 10.46L3.45996 13.46C2.54917 14.403 2.04519 15.666 2.05659 16.977C2.06798 18.288 2.59382 19.5421 3.52086 20.4691C4.44791 21.3961 5.70197 21.922 7.01296 21.9334C8.32394 21.9448 9.58694 21.4408 10.53 20.53L12.24 18.82"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                URL Checker
+            </button>
+            <button class="tab-btn" data-tab="quiz">
+                <svg class="tab-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <path
+                        d="M21 12V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Awareness Quiz
+            </button>
+            <button class="tab-btn" data-tab="guide">
+                <svg class="tab-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 19.5C4 18.837 4.26339 18.2011 4.73223 17.7322C5.20107 17.2634 5.83696 17 6.5 17H20"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    <path
+                        d="M6.5 2H20V22H6.5C5.83696 22 5.20107 21.7366 4.73223 21.2678C4.26339 20.7989 4 20.163 4 19.5V4.5C4 3.83696 4.26339 3.20107 4.73223 2.73223C5.20107 2.26339 5.83696 2 6.5 2Z"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Learning Center
+            </button>
+        </nav>
+
+        <!-- Tab Content -->
+        <main class="content">
+            <!-- Email Analyzer Tab -->
+            <div class="tab-content active" id="email-tab">
+                <div class="section-header">
+                    <h2>Email Phishing Analyzer</h2>
+                    <p>Paste email content below to analyze for phishing indicators</p>
+                </div>
+
+                <div class="analyzer-grid">
+                    <div class="input-section">
+                        <form id="email-form">
+                            <div class="form-group">
+                                <label for="email-sender">Sender Email Address</label>
+                                <input type="text" id="email-sender" placeholder="e.g., security@example.com" />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email-subject">Email Subject</label>
+                                <input type="text" id="email-subject" placeholder="e.g., Urgent: Verify Your Account" />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email-body">Email Body</label>
+                                <textarea id="email-body" rows="8"
+                                    placeholder="Paste the email content here..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Email Authentication (Optional)</label>
+                                <div class="auth-grid">
+                                    <select id="spf-status">
+                                        <option value="">SPF: Unknown</option>
+                                        <option value="pass">SPF: Pass</option>
+                                        <option value="fail">SPF: Fail</option>
+                                        <option value="softfail">SPF: Soft Fail</option>
+                                    </select>
+                                    <select id="dkim-status">
+                                        <option value="">DKIM: Unknown</option>
+                                        <option value="pass">DKIM: Pass</option>
+                                        <option value="fail">DKIM: Fail</option>
+                                    </select>
+                                    <select id="dmarc-status">
+                                        <option value="">DMARC: Unknown</option>
+                                        <option value="pass">DMARC: Pass</option>
+                                        <option value="fail">DMARC: Fail</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                Analyze Email
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="results-section" id="email-results">
+                        <div class="placeholder">
+                            <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                            <p>Analysis results will appear here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- URL Checker Tab -->
+            <div class="tab-content" id="url-tab">
+                <div class="section-header">
+                    <h2>URL Phishing Checker</h2>
+                    <p>Enter a URL to check for suspicious patterns and phishing indicators</p>
+                </div>
+
+                <div class="analyzer-grid">
+                    <div class="input-section">
+                        <form id="url-form">
+                            <div class="form-group">
+                                <label for="url-input">URL to Analyze</label>
+                                <input type="text" id="url-input" placeholder="https://example.com/path" />
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                                Check URL
+                            </button>
+                        </form>
+
+                        <div class="quick-test">
+                            <p class="quick-test-label">Quick Test URLs:</p>
+                            <div class="quick-test-buttons">
+                                <button class="btn-quick" data-url="https://www.google.com">Safe URL</button>
+                                <button class="btn-quick" data-url="http://paypa1.com/verify">Suspicious URL</button>
+                                <button class="btn-quick" data-url="http://192.168.1.1/login">IP Address</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="results-section" id="url-results">
+                        <div class="placeholder">
+                            <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M10 13C10.4295 13.5741 10.9774 14.0491 11.6066 14.3929C12.2357 14.7367 12.9315 14.9411 13.6467 14.9923C14.3618 15.0435 15.0796 14.9403 15.7513 14.6897C16.4231 14.4392 17.0331 14.047 17.54 13.54L20.54 10.54C21.4508 9.59695 21.9548 8.33394 21.9434 7.02296C21.932 5.71198 21.4061 4.45791 20.4791 3.53087C19.5521 2.60383 18.298 2.07799 16.987 2.0666C15.676 2.0552 14.413 2.55918 13.47 3.46997L11.75 5.17997"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path
+                                    d="M14 11C13.5705 10.4259 13.0226 9.95083 12.3934 9.60707C11.7642 9.26331 11.0684 9.05889 10.3533 9.00768C9.63816 8.95646 8.92037 9.05965 8.24861 9.31023C7.57685 9.5608 6.96684 9.95303 6.45996 10.46L3.45996 13.46C2.54917 14.403 2.04519 15.666 2.05659 16.977C2.06798 18.288 2.59382 19.5421 3.52086 20.4691C4.44791 21.3961 5.70197 21.922 7.01296 21.9334C8.32394 21.9448 9.58694 21.4408 10.53 20.53L12.24 18.82"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                            <p>URL analysis results will appear here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Awareness Quiz Tab -->
+            <div class="tab-content" id="quiz-tab">
+                <div class="section-header">
+                    <h2>Phishing Awareness Quiz</h2>
+                    <p>Test your ability to identify phishing attempts</p>
+                </div>
+
+                <div id="quiz-start" class="quiz-start">
+                    <div class="quiz-intro">
+                        <h3>Ready to Test Your Skills?</h3>
+                        <p>This quiz will present you with real and fake emails/URLs. Your job is to identify which ones
+                            are phishing attempts.</p>
+
+                        <div class="quiz-options">
+                            <div class="form-group">
+                                <label for="quiz-count">Number of Questions</label>
+                                <select id="quiz-count">
+                                    <option value="5">5 Questions</option>
+                                    <option value="10">10 Questions</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="quiz-difficulty">Difficulty Level</label>
+                                <select id="quiz-difficulty">
+                                    <option value="">All Levels</option>
+                                    <option value="easy">Easy</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="hard">Hard</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button id="start-quiz-btn" class="btn btn-primary btn-large">
+                            Start Quiz
+                        </button>
+                    </div>
+                </div>
+
+                <div id="quiz-question" class="quiz-question" style="display: none;">
+                    <!-- Quiz question content will be inserted here -->
+                </div>
+
+                <div id="quiz-results" class="quiz-results" style="display: none;">
+                    <!-- Quiz results will be inserted here -->
+                </div>
+            </div>
+
+            <!-- Learning Center Tab -->
+            <div class="tab-content" id="guide-tab">
+                <div class="section-header">
+                    <h2>Phishing Detection Guide</h2>
+                    <p>Learn to identify and protect yourself from phishing attacks</p>
+                </div>
+
+                <div id="guide-content" class="guide-content">
+                    <div class="placeholder">
+                        <svg class="placeholder-icon" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                        <p>Loading guide content...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>⚠️ For educational and authorized security testing purposes only</p>
+            <p class="footer-note">PhishGuard © 2026 - Advanced Security Awareness Platform</p>
+        </footer>
+    </div>
+
+    <script src="phishing_app.js"></script>
+</body>
+
+</html>
